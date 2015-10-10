@@ -37,10 +37,14 @@ JSI 是一个前端开发调试和打包工具集。包含如下三部分：
 
 ##参考文件：
 
-1. 如何开发一个OPOA运用程序。
+1. liteXML 模板语法
+
+      https://github.com/jindw/lite/wiki
+
+2. 如何开发一个OPOA运用程序。
 
       https://github.com/jindw/opoa
 
-2. 如何使用jsi按需载入模块
+3. 如何使用jsi按需载入模块
 
       待续....
