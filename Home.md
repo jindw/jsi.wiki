@@ -30,7 +30,7 @@ JSI 是一个前端开发调试和打包工具集。包含如下三部分：
 
 ## hello world
 
-1. $ cd <webroot>
+1. $ cd [webroot]
 
          -- 跳转到web 工作目录
 3. $ jsi example
